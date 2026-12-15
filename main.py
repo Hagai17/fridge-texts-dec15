@@ -1,13 +1,11 @@
 import os
 
-LINE = "u up? you said 'just water,' then ate shredded cheese by the handful like a raccoon in my light. I saw everything."
+LINE = "Third visit tonight, and you're eating shredded cheese straight from the bag with your head in my light. At least pretend you came for water."
 
-
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE)
-
+        f.write(LINE + "\n")
 
 if __name__ == "__main__":
     main()
